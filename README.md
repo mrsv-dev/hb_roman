@@ -4,6 +4,13 @@
 
 Весь сайт в `index.html`, сборка не нужна. Публикуется через GitHub Pages: **Settings → Pages → Deploy from a branch → main, / (root)**.
 
+## Две версии
+
+- Обычная: `https://mrsv-dev.github.io/hb_roman/`
+- 8-битная: `https://mrsv-dev.github.io/hb_roman/?type=8`
+
+Тексты и вопросы общие. Пиксельные стили собраны под `.px`, сцена с дачей рисуется в блоке `if (PX)`.
+
 ## Что где менять
 
 - Вопросы и реакции: массив `QUESTIONS`.
